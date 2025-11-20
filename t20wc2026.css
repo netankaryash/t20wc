@@ -1,0 +1,145 @@
+/* Reset some default styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: radial-gradient(circle at top, #152238 0, #050816 45%, #000000 100%);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 12px;
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    max-width: 960px;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+}
+
+/* Table caption */
+caption {
+    caption-side: top;
+    font-size: 1.8rem;
+    font-weight: 700;
+    padding: 16px 12px 10px;
+    color: #f5f7ff;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+    letter-spacing: 1px;
+    
+}
+
+/* Header cells */
+th,
+td {
+    padding: 12px 14px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.98rem;
+}
+
+/* Column headers row */
+th {
+    background: linear-gradient(90deg, #143d73, #1c65b8);
+    color: #fdfdfd;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+/* Group header rows - the ones with colspan="6" */
+th[colspan="6"] {
+    background: linear-gradient(90deg, #ff9800, #ff5722);
+    font-size: 1.1rem;
+    letter-spacing: 1.5px;
+    text-align: left;
+    padding-left: 18px;
+}
+
+/* Team name column */
+td:first-child {
+    text-align: left;
+    font-weight: 600;
+    color: #fdfdfd;
+}
+
+/* Alternate row coloring (only on data cells) */
+tr:nth-child(even) td {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+tr:nth-child(odd) td {
+    background: transparent;
+}
+
+/* Hover effect on rows (only data rows) */
+tr:hover td {
+    background: rgba(76, 175, 80, 0.18);
+    transition: background 0.25s ease, transform 0.25s ease;
+    transform: translateY(-1px);
+}
+
+/* Emphasize points & NRR a bit */
+td:nth-child(5) { /* Points column */
+    font-weight: 700;
+}
+
+td:nth-child(6) { /* NRR column */
+    font-family: "Consolas", "Courier New", monospace;
+}
+
+/* Make it responsive for mobile */
+@media (max-width: 768px) {
+    body {
+        padding: 20px 8px;
+    }
+
+    table {
+        font-size: 0.9rem;
+        max-width: 100%;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    caption {
+        font-size: 1.4rem;
+        padding: 12px 8px 8px;
+    }
+
+    th,
+    td {
+        padding: 8px 10px;
+    }
+}
+/* Extra small screens */
+@media (max-width: 480px) {
+    th[colspan="6"] {
+        font-size: 1rem;
+        padding-left: 12px;
+    }
+
+    td:first-child {
+        font-size: 0.95rem;
+    }
+}
+
+
+
+
+
+
+
+
+
